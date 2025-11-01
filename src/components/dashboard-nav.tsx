@@ -7,7 +7,7 @@ import {
   SidebarMenuItem,
   SidebarMenuButton,
 } from '@/components/ui/sidebar';
-import { LayoutDashboard, LineChart, Siren } from 'lucide-react';
+import { LayoutDashboard, LineChart, Siren, Video } from 'lucide-react';
 
 const links = [
   {
@@ -24,6 +24,11 @@ const links = [
     href: '/dashboard/yield-prediction',
     label: 'Yield Prediction',
     icon: LineChart,
+  },
+  {
+    href: '/dashboard/live-yield-prediction',
+    label: 'Live Yield Prediction',
+    icon: Video,
   },
 ];
 
