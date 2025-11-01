@@ -1,3 +1,46 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "healthy-wheat",
+      "description": "A vibrant, healthy wheat field under a clear blue sky.",
+      "imageUrl": "https://images.unsplash.com/photo-1646684662890-a5076aef9010?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx3aGVhdCUyMGZpZWxkfGVufDB8fHx8MTc2MTg2NDY4MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wheat field"
+    },
+    {
+      "id": "diseased-leaf",
+      "description": "Close-up of a leaf showing signs of disease, with yellow and brown spots.",
+      "imageUrl": "https://images.unsplash.com/photo-1724301693358-090ac5f0be83?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkaXNlYXNlZCUyMGxlYWZ8ZW58MHx8fHwxNzYxOTM0MTA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "diseased leaf"
+    },
+    {
+      "id": "corn-field-historical",
+      "description": "A sprawling cornfield from a past season, showing mature stalks.",
+      "imageUrl": "https://images.unsplash.com/photo-1658902748005-4a1c2ca3e148?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjb3JuJTIwZmllbGR8ZW58MHx8fHwxNzYxOTM5MDc2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "corn field"
+    },
+    {
+      "id": "corn-field-realtime",
+      "description": "A real-time view of a cornfield with developing cobs.",
+      "imageUrl": "https://images.unsplash.com/photo-1758158476251-b1754057722e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxyaXBlJTIwY29ybnxlbnwwfHx8fDE3NjE5NzUzMjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ripe corn"
+    },
+    {
+      "id": "live-feed-1",
+      "description": "Live feed showing rows of young sprouts in a field.",
+      "imageUrl": "https://images.unsplash.com/photo-1757557768362-89bc57635dbd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxncmVlbiUyMHNwcm91dHN8ZW58MHx8fHwxNzYxOTc1MzIxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "green sprouts"
+    },
+    {
+      "id": "live-feed-2",
+      "description": "Live feed of a vineyard with grapes on the vine.",
+      "imageUrl": "https://images.unsplash.com/photo-1712560357606-5696232746a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8dmluZXlhcmQlMjBncmFwZXN8ZW58MHx8fHwxNzYxOTc1MzIxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vineyard grapes"
+    },
+    {
+      "id": "pest-damage",
+      "description": "A leaf with visible damage from insect pests.",
+      "imageUrl": "https://images.unsplash.com/photo-1760960850756-f7bad3109850?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwZXN0JTIwZGFtYWdlfGVufDB8fHx8MTc2MTk3NTMyMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pest damage"
+    }
+  ]
 }
